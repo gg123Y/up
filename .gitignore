@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+.env
+public/uploads/*
+!public/uploads/.gitkeep
+test-results/
+*.log
+.local-postgres/
